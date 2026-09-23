@@ -39,20 +39,27 @@
 // console.log(typeof a)
 
 
-const a=5;
-const b=6;
+// const a=5;
+// const b=6;
 
-console.log(a+b)
-const c=a+b
-const sub = a-b 
-const mul =a*b
-const div=a/b
-const mod=a%b
-console.log(div)
+// console.log(a+b)
+// const c=a+b
+// const sub = a-b 
+// const mul =a*b
+// const div=a/b
+// const mod=a%b
+// console.log(div)
 
 
 
-console.log(c)
+// console.log(c)
+
+let a=10
+let b=15
+let c=a+b
+
+console.log(c);
+
 
 
 
